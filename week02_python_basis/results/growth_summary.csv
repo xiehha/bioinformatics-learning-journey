@@ -1,0 +1,9 @@
+﻿condition,time_h,mean_od600
+Control,0,0.083
+Control,2,0.123
+Control,4,0.260
+Control,6,0.507
+Treatment,0,0.083
+Treatment,2,0.103
+Treatment,4,0.170
+Treatment,6,0.300
